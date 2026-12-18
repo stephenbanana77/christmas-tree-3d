@@ -135,6 +135,11 @@ h1 {
     line-height: 1.6;
 }
 
+#camera-feedback {
+    color: #fceea7;
+    margin: 0;
+}
+
 input[type='file'] {
     /* 不能用 display:none，否则键盘用户无法聚焦到 label 里的 input */
     position: absolute;
@@ -240,14 +245,14 @@ input[type='file'] {
     }
 
     .btn-group { justify-content: stretch; }
-    .upload-btn { flex: 1; }
+    .upload-btn { flex: 1; min-width: 0; }
     .hint-text { text-align: center; }
 
     #webcam-wrapper {
         width: 140px;
         height: 105px;
         bottom: auto;
-        top: 20px;
+        top: 84px;
         left: 20px;
     }
 }

@@ -4,9 +4,9 @@
 
 **挥挥手，让一棵由几千个粒子组成的圣诞树炸裂成星云。**
 
-[**▶ 在线体验**](https://timo8848.github.io/gesture-Christmas_tree-3d_with_photo/) · [English](README.en.md)
+[**▶ 在线体验**](https://stephenbanana77.github.io/christmas-tree-3d/) · [English](README.en.md) · [原项目](https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo)
 
-[![Live Demo](https://img.shields.io/badge/demo-live-d4af37?style=flat-square)](https://timo8848.github.io/gesture-Christmas_tree-3d_with_photo/)
+[![Live Demo](https://img.shields.io/badge/demo-live-d4af37?style=flat-square)](https://stephenbanana77.github.io/christmas-tree-3d/)
 [![Three.js](https://img.shields.io/badge/three.js-r160-000000?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-hand%20tracking-00897b?style=flat-square)](https://developers.google.com/mediapipe)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
@@ -41,7 +41,7 @@
 
 ### 🖐️ 手势模式
 
-确保浏览器允许使用摄像头，然后：
+先点击「开启手势控制」，并在浏览器提示时允许使用摄像头，然后进行以下操作。随时可点击同一按钮关闭摄像头。
 
 | 手势 | 效果 |
 | --- | --- |
@@ -112,7 +112,7 @@ python3 -m http.server 8000   # 或者：npx http-server .
 
 ## 🛠️ 用了什么 (Tech)
 
-纯前端，没有框架，没有打包工具，依赖通过 importmap 从 CDN 引入：
+纯前端，没有框架，没有打包工具，Three.js 和 MediaPipe 运行库随站点发布，通过 import map 加载。开启手势时，客端从 Google 下载识别模型。
 
 * **[Three.js](https://threejs.org/) 0.160** — 3D 渲染、粒子系统、Bloom 后期
 * **[MediaPipe Tasks Vision](https://developers.google.com/mediapipe) 0.10** — 手势识别
