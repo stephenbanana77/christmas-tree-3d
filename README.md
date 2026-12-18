@@ -112,7 +112,7 @@ python3 -m http.server 8000   # 或者：npx http-server .
 
 ## 🛠️ 用了什么 (Tech)
 
-纯前端，没有框架，没有打包工具，Three.js 和 MediaPipe 运行库随站点发布，通过 import map 加载。开启手势时，客端从 Google 下载识别模型。
+纯前端，没有框架，没有打包工具。Three.js 和 MediaPipe 运行库随站点发布，通过 import map 加载。开启手势时，浏览器会从 Google 下载识别模型。
 
 * **[Three.js](https://threejs.org/) 0.160** — 3D 渲染、粒子系统、Bloom 后期
 * **[MediaPipe Tasks Vision](https://developers.google.com/mediapipe) 0.10** — 手势识别

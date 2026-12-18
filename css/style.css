@@ -86,7 +86,7 @@ h1 {
 /* ============ 控制按钮 ============ */
 .controls-wrapper {
     position: absolute;
-    top: 30px;
+    top: 108px;
     right: 30px;
     pointer-events: auto;
     display: flex;
